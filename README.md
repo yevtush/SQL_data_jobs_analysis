@@ -117,3 +117,11 @@ ORDER BY
     top_paying_skills.avg_yearly_salary DESC;
 ```
 This query combines two perspectives — skill demand and salary — to identify the most valuable skills for Data Analysts. It first calculates how frequently each skill appears in job postings and then computes the average salary associated with those skills. By joining these results, it highlights skills that are both highly sought-after and well-compensated.
+## Results
+| skill | number_of_jobs | avg_yearly_salary |
+| ------------- | ------------- | ------------- |
+| sql  | 92628  | 96435.33  |
+| excel  | 67031  | 86418.9  |
+| python  | 57326  | 101511.85  |
+| tableau  | 46554  | 97978.08  |
+| power bi  | 39468  | 92323.6  |
